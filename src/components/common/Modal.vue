@@ -9,11 +9,11 @@
                 <span class="inline-block h-screen align-middle" aria-hidden="true">&#8203;</span>
 
                 <!-- 모달 컨텐츠 -->
-                <div class="inline-block w-full max-w-4xl p-6 my-8 text-left align-middle bg-white dark:bg-gray-800 rounded-2xl shadow-xl transform transition-all"
+                <div class="inline-block w-full max-w-4xl p-6 my-8 text-left align-middle bg-white dark:bg-charcoal-light rounded-2xl shadow-xl transform transition-all"
                     @click.stop>
                     <!-- 닫기 버튼 -->
                     <button
-                        class="absolute top-4 right-4 p-2 text-gray-400 hover:text-gray-500 dark:text-gray-500 dark:hover:text-gray-400"
+                        class="absolute top-4 right-4 p-2 text-ink-light/45 hover:text-ink-light dark:text-ink-dark/45 dark:hover:text-ink-dark transition-colors"
                         @click="closeModal">
                         <i class="fas fa-times text-xl"></i>
                     </button>
