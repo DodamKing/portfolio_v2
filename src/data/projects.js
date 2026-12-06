@@ -7,6 +7,48 @@ const getScreenshots = (images) => images.map(img => getImageUrl(img))
 
 export const projects = [
     {
+        id: 11,
+        title: 'DIBE2 App',
+        type: 'Personal',
+        category: 'Music Streaming App',
+        platform: 'mobile',
+        period: '2026.07 - 현재',
+        shortDescription: '화면을 꺼도 끊기지 않는 DIBE2 음악 스트리밍 안드로이드 앱',
+        fullDescription: `
+            웹으로 운영하던 음악 스트리밍 서비스 DIBE2를 Flutter 안드로이드 앱으로 옮겼습니다.
+            모바일 브라우저에서는 화면을 끄거나 다른 앱으로 넘어가면 음악이 멈추는 한계가 있어,
+            재생을 네이티브로 처리해 백그라운드 재생과 잠금화면 컨트롤을 지원하는 것이 출발점이었습니다.
+
+            지인들이 실제로 쓰면서 주는 피드백을 반영해 지금까지 20번 넘게 업데이트했습니다.
+            • audio_service 기반 백그라운드 재생, 잠금화면·알림 미디어 컨트롤
+            • 오디오와 영상 모드를 오가도 재생 위치가 그대로 이어지는 전환
+            • 곡마다 다른 음량을 고르게 맞추는 음량 정규화
+            • 기존 웹 서비스의 API와 로그인(구글·카카오)을 그대로 재사용
+
+            스토어를 거치지 않는 배포 체계도 직접 만들었습니다.
+            로그인한 사용자만 APK를 받을 수 있게 하고, 앱이 새 버전을 감지해 안에서 바로 업데이트하며,
+            릴리스 스크립트가 서명을 검증한 뒤에만 배포되도록 했습니다.
+            재생이 끊기는 문제는 실기기에서 직접 원인을 찾아 청크 단위 다운로드로 해결했습니다.
+        `,
+        image: getImageUrl('dibe2app/main.jpg'),
+        screenshots: getScreenshots([
+            'dibe2app/main.jpg',
+            'dibe2app/1.jpg',
+            'dibe2app/2.jpg',
+            'dibe2app/3.jpg',
+            'dibe2app/4.jpg',
+        ]),
+        technologies: ['Flutter', 'Dart', 'just_audio', 'audio_service', 'video_player', 'Netlify Functions', 'JWT'],
+        features: [
+            '백그라운드 재생과 잠금화면·알림 미디어 컨트롤',
+            '오디오 ↔ 영상 모드 전환 시 재생 위치 유지',
+            '트랙별 음량 정규화',
+            'Top 100 차트, 테마 플레이리스트, 가사',
+            '구글·카카오 소셜 로그인',
+            '로그인 사용자 전용 배포와 인앱 자동 업데이트',
+        ],
+    },
+    {
         id: 10,
         title: 'autoGOM',
         type: 'Personal',
